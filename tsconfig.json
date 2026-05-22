@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "compilerOptions": {},
+  "extends": "expo/tsconfig.base",
+  "exclude": ["node_modules", "**/node_modules"]
+}
